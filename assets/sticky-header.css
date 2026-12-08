@@ -1,0 +1,44 @@
+/* Sticky native header; preserve normal document flow. */
+.wp-site-blocks > header.wp-block-template-part:has(.themes-inn-starter-native-header) {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: var(--wp--preset--color--base, #fff);
+}
+body.admin-bar .wp-site-blocks > header.wp-block-template-part:has(.themes-inn-starter-native-header) { top: 32px; }
+@media (max-width: 782px) {
+    body.admin-bar .wp-site-blocks > header.wp-block-template-part:has(.themes-inn-starter-native-header) { top: 46px; }
+}
+@media (max-width: 600px) {
+    /* The core admin bar scrolls away at this breakpoint. */
+    body.admin-bar .wp-site-blocks > header.wp-block-template-part:has(.themes-inn-starter-native-header) { top: 0; }
+}
+
+/* Navigation polish, scoped to the installed Starter Sites header. */
+.wp-site-blocks > header.wp-block-template-part .themes-inn-starter-native-header .wp-block-navigation a {
+    text-decoration: none !important;
+    transition: color .18s ease;
+}
+.wp-site-blocks > header.wp-block-template-part .themes-inn-starter-native-header .wp-block-navigation a:is(:hover,:focus-visible,[aria-current="page"]),
+.wp-site-blocks > header.wp-block-template-part .themes-inn-starter-native-header .wp-block-navigation .current-menu-item > a {
+    color: var(--themes-inn-starter-nav-accent, #ff7c00) !important;
+    text-decoration: none !important;
+}
+.themes-inn-starter-native-header .wp-block-navigation a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+@media (min-width: 600px) {
+    .wp-site-blocks > header.wp-block-template-part .themes-inn-starter-native-header .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__container > .wp-block-navigation-item > .wp-block-navigation__submenu-container {
+        left: 50%; right: auto; transform: translateX(-50%); top: 100%;
+        background: #fff !important; color: #222 !important;
+        border: 0 !important; border-radius: 8px;
+        box-shadow: 0 8px 28px rgba(0,0,0,.13);
+    }
+    .wp-site-blocks > header.wp-block-template-part .themes-inn-starter-native-header .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container a {
+        color: #222 !important; text-align: left; padding: 12px 20px;
+    }
+    .wp-site-blocks > header.wp-block-template-part .themes-inn-starter-native-header .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container a:is(:hover,:focus-visible,[aria-current="page"]) {
+        color: var(--themes-inn-starter-nav-accent, #ff7c00) !important;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .themes-inn-starter-native-header .wp-block-navigation a { transition: none; }
+}

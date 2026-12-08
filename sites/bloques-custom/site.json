@@ -1,0 +1,24 @@
+{
+  "id": "bloques-custom",
+  "name": "Bloques Custom",
+  "version": "1.0.0",
+  "description": "Demo starter site built with native WordPress blocks.",
+  "content_language": "en_US",
+  "pages": [
+    { "slug": "home", "title": "Home", "file": "generated-by-importer", "front_page": true },
+    { "slug": "blog", "title": "Blog", "file": "generated-by-importer", "posts_page": true }
+  ],
+  "assets": [
+    {
+      "file": "assets/images/hero-abstract.png",
+      "type": "image/png",
+      "purpose": "hero-image",
+      "license_record": "ASSET-CREDITS.txt"
+    }
+  ],
+  "requirements": {
+    "wordpress": "6.0",
+    "php": "7.4",
+    "editor": "Gutenberg"
+  }
+}

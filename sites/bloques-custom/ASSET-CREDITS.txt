@@ -1,0 +1,12 @@
+Bloques Custom starter site — bundled asset record
+
+hero-abstract.png
+- Type: original geometric illustration (PNG)
+- Creator: Themes Inn
+- Creation method: generated programmatically from geometric shapes for this starter site
+- External source material: none
+- Third-party trademarks, photographs, and recognizable people: none
+- Included locally in the plugin and copied into the WordPress Media Library during import
+- Distribution: included under the plugin's GPL-2.0-or-later distribution terms
+
+landscape.png and person.png: original geometric placeholders created for Themes Inn, GPL-2.0-or-later.

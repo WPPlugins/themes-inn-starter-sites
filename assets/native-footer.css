@@ -1,0 +1,29 @@
+.wp-site-blocks > footer.wp-block-template-part:has(.themes-inn-starter-native-footer) { background:#111; margin-block:0; }
+.wp-site-blocks > footer.wp-block-template-part > .themes-inn-starter-native-footer,
+body.themes-inn-starter-site .wp-site-blocks > footer.wp-block-template-part > .themes-inn-starter-native-footer { background:#111; color:#fff; padding:40px clamp(24px,6vw,96px) 40px !important; margin:0 !important; }
+.themes-inn-starter-native-footer > .wp-block-columns, .themes-inn-starter-native-footer > .themes-inn-starter-footer-copyright { max-width:1280px !important; margin-inline:auto !important; }
+.themes-inn-starter-native-footer .wp-block-columns { gap:32px; }
+.wp-site-blocks .themes-inn-starter-native-footer :is(h2,h3,p,a,.wp-block-site-title) { color:#fff !important; }
+.wp-site-blocks .themes-inn-starter-native-footer a:hover { color:#ff7c00 !important; }
+.themes-inn-starter-native-footer h3 { font-size:18px !important; margin:0 0 12px; }
+.themes-inn-starter-native-footer p,.themes-inn-starter-native-footer .wp-block-navigation { font-size:14px; line-height:1.6; }
+.wp-site-blocks .themes-inn-starter-native-footer > .themes-inn-starter-footer-copyright,
+body.themes-inn-starter-site .wp-site-blocks > footer.wp-block-template-part .themes-inn-starter-native-footer > .themes-inn-starter-footer-copyright { border-top:1px solid #444; padding-block:16px; margin-top:28px !important; gap:8px; }
+.themes-inn-starter-native-footer .themes-inn-starter-footer-copyright p { margin:0; font-size:13px; }
+@media(max-width:781px) { .themes-inn-starter-native-footer .wp-block-columns { gap:24px; } }
+
+@media(max-width:781px) {
+ .wp-site-blocks > footer.wp-block-template-part > .themes-inn-starter-native-footer,
+ body.themes-inn-starter-site .wp-site-blocks > footer.wp-block-template-part > .themes-inn-starter-native-footer { padding-block:40px 24px !important; }
+}
+
+/* Compact footer navigation, independent of global block spacing. */
+.wp-site-blocks .themes-inn-starter-native-footer .wp-block-navigation,
+.wp-site-blocks .themes-inn-starter-native-footer .wp-block-navigation__container,
+.wp-site-blocks .themes-inn-starter-native-footer .wp-block-page-list { gap:8px !important; }
+.wp-site-blocks .themes-inn-starter-native-footer .wp-block-navigation-item { margin:0 !important; }
+.wp-site-blocks .themes-inn-starter-native-footer .wp-block-navigation-item__content { font-size:14px !important; line-height:1.5; text-decoration:none !important; }
+.wp-site-blocks .themes-inn-starter-native-footer .wp-block-navigation-item__content:hover,
+.wp-site-blocks .themes-inn-starter-native-footer .wp-block-navigation-item__content:focus-visible { text-decoration:none !important; }
+.wp-site-blocks .themes-inn-starter-native-footer p { font-size:14px !important; }
+.wp-site-blocks .themes-inn-starter-native-footer .themes-inn-starter-footer-copyright p { font-size:13px !important; }
